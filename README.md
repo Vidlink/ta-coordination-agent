@@ -4,7 +4,7 @@ Three scheduled AI agents that run the weekly admin of a university teaching tea
 
 Built by [Vidushi Bhadola](https://www.linkedin.com/in/vidushi-bhadola/) with Claude, Google Sheets and Gmail.
 
-> **Status:** built and running on a schedule in test mode, where every email is addressed to me. A live pilot is proposed for the spring 2027 term and depends on the professor's approval. The sample files are entirely fictional; the audit counts below come from a real term, with names removed.
+> **Status:** built and running on a schedule in test mode, where every email is addressed to me. The sample files are entirely fictional; the audit counts below come from a real term, with names removed.
 
 ![Example approval packet](examples/monday-approval-packet.png)
 
