@@ -1,0 +1,27 @@
+Today: 2026-09-14
+
+AGENT 1: daily reminders
+  Alex: S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Bea: S03 cohort A Due today; S03 cohort B Starts today; S03 cohort B Due in 2 days; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Carlos: S02 cohort B Starts today; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Dana: S02 cohort B Starts today; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Eli: S02 cohort B Starts today; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Fatima: S03 cohort A Due today; S03 cohort B Starts today; S03 cohort B Due in 2 days; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Grace: S03 cohort A Due today; S03 cohort B Starts today; S03 cohort B Due in 2 days; S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Hugo: S04 cohort A Starts today; S04 cohort A Due in 2 days
+  Staffing alert: S05 (Short), S06 (Unfilled)
+
+AGENT 2: hours reminder, week ending 2026-09-20
+  Remind: Alex, Bea, Carlos, Dana, Eli, Fatima, Grace, Hugo
+
+AGENT 3: approval packet, week ending 2026-09-13
+  6 of 8 submitted, 6 flags
+  Alex        3 h     8 total     $60.00  No matching task
+  Bea         5 h     9 total    $100.00  
+  Carlos      9 h    11 total    $180.00  Jump
+  Dana        6 h     9 total    $120.00  Duplicate entry
+  Eli         0 h     4 total      $0.00  Missing
+  Fatima      4 h     7 total     $80.00  Over allocation
+  Grace       3 h     5 total     $60.00  
+  Hugo        0 h     2 total      $0.00  Missing
+  Staffing, next 14 days: S05, S06
